@@ -1,0 +1,5 @@
+ Review endpoint this week (T11)
+ Implement parser this week (T16)
+ Test database this week (T20)
+ Document script for release (T21)
+ Design parser immediately (T30)

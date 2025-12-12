@@ -1,0 +1,3 @@
+Total Food: 990.43
+Total Transport: 197.41
+Total Entertainment: 307.5
